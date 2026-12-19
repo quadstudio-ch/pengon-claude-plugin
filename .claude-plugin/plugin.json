@@ -1,0 +1,19 @@
+{
+  "name": "pengon",
+  "displayName": "Pengon",
+  "version": "1.0.0",
+  "description": "Check the messages Pengon held from your Squarespace contact form, find real customers among them, and get a weekly summary.",
+  "author": {
+    "name": "Quad Studio",
+    "url": "https://quadstudio.ch"
+  },
+  "homepage": "https://pengon.dev/help/connect-claude/",
+  "license": "MIT",
+  "keywords": [
+    "squarespace",
+    "contact-form",
+    "spam-filter"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://pengon.dev/privacy/"
+}

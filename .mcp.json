@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pengon": { "type": "http", "url": "https://api.pengon.dev/mcp" }
+  }
+}

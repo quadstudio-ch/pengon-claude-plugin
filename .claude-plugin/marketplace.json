@@ -1,0 +1,12 @@
+{
+  "name": "pengon",
+  "description": "The Pengon plugin for Claude.",
+  "owner": { "name": "Quad Studio", "url": "https://quadstudio.ch" },
+  "plugins": [
+    {
+      "name": "pengon",
+      "source": "./",
+      "description": "Check the messages Pengon held from your Squarespace contact form, find real customers among them, and get a weekly summary."
+    }
+  ]
+}
