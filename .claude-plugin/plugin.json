@@ -8,6 +8,9 @@
     "url": "https://quadstudio.ch"
   },
   "homepage": "https://pengon.dev/help/connect-claude/",
+  "documentationUrl": "https://pengon.dev/help/connect-claude/",
+  "supportUrl": "https://pengon.dev/help/",
+  "repository": "https://github.com/quadstudio-ch/pengon-claude-plugin",
   "license": "MIT",
   "keywords": [
     "squarespace",
@@ -15,5 +18,6 @@
     "spam-filter"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://pengon.dev/privacy/"
+  "privacyPolicyUrl": "https://pengon.dev/privacy/",
+  "termsOfServiceUrl": "https://pengon.dev/terms/"
 }
